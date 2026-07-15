@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genshin Gallery | Premium Character Collection</title>
+  <meta name="description" content="A premium interactive gallery of Genshin Impact characters featuring stunning visuals and immersive effects.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-text">GENSHIN GALLERY</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Page Transition -->
+  <div class="page-transition"></div>
+
+  <!-- Backgrounds -->
+  <div class="bg-gradient"></div>
+  <div class="vignette"></div>
+  <div class="noise"></div>
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="logo">GENSHIN GALLERY</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Gallery</a></li>
+      <li><a href="https://genshin.hoyoverse.com" target="_blank">Official</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-badge">Interactive Experience</div>
+    <h1>Teyvat Awaits</h1>
+    <p>Discover the legends of Teyvat through an immersive visual journey. Each character tells a story written in the elements themselves.</p>
+    <div class="scroll-indicator">
+      <span>Explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-section">
+    <h2 class="section-title reveal">The Characters</h2>
+    <p class="section-subtitle reveal">Select a hero to begin your journey</p>
+    <div class="character-grid" id="character-grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Genshin Gallery · Fan-made premium experience · Not affiliated with HoYoverse</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
